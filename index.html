@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KALSITO-SWMS | Smart Waste Management</title>
+<style>
+:root{--navy:#173b35;--green:#26745b;--mint:#e9f4ee;--bg:#f5f7f5;--ink:#1d2b26;--muted:#6c7b73;--line:#e3eae5;--white:#fff;--amber:#b7791f;--red:#b54747;--shadow:0 8px 24px rgba(25,55,40,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.shell{display:flex;min-height:100vh}.sidebar{width:245px;background:var(--navy);color:#fff;padding:25px 17px;display:flex;flex-direction:column;flex-shrink:0}.brand{display:flex;gap:11px;align-items:center;padding:0 9px 28px}.logo{width:39px;height:39px;border-radius:12px;background:#d9efe2;color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:19px}.brand b{display:block;font-size:17px;letter-spacing:.4px}.brand small{color:#b8d1c4;font-size:10px;letter-spacing:1.2px}.navlabel{color:#91b4a2;font-size:10px;text-transform:uppercase;letter-spacing:1.4px;padding:12px 12px 8px}.nav button{width:100%;border:0;background:transparent;color:#d8e7df;text-align:left;padding:11px 12px;border-radius:9px;margin:2px 0;display:flex;gap:12px;align-items:center}.nav button.active,.nav button:hover{background:#2d594b;color:white}.nav .ico{width:18px;text-align:center;font-size:16px}.sidefoot{margin-top:auto;padding:15px 11px 0;color:#a9c4b6;font-size:11px;border-top:1px solid #3b6254}.main{flex:1;min-width:0}.topbar{height:70px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px}.crumb{color:var(--muted);font-size:12px}.user{display:flex;align-items:center;gap:10px}.avatar{width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--green);display:grid;place-items:center;font-weight:700}.content{padding:30px 34px;max-width:1450px;margin:auto}.heading{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:24px}.heading h1{font-size:25px;margin:0 0 5px;letter-spacing:-.5px}.heading p{margin:0;color:var(--muted)}.btn{border:1px solid var(--line);background:white;color:var(--ink);padding:9px 14px;border-radius:9px;font-weight:600}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.btn:hover{filter:brightness(.97)}.grid{display:grid;gap:16px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:18px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:18px;box-shadow:var(--shadow)}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.stat-icon{width:34px;height:34px;border-radius:10px;background:var(--mint);display:grid;place-items:center;color:var(--green);font-size:17px}.stat-value{font-size:27px;font-weight:750;margin:10px 0 2px;letter-spacing:-.8px}.stat-foot{font-size:11px;color:var(--muted)}.two{grid-template-columns:1.35fr 1fr;margin-bottom:18px}.card h3{font-size:15px;margin:0 0 3px}.sub{font-size:11px;color:var(--muted);margin-bottom:17px}.chart{height:190px;display:flex;align-items:end;gap:14px;padding:12px 4px 0;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to bottom,transparent 0,transparent 46px,#edf1ee 47px)}.barwrap{height:100%;flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:7px}.bar{width:min(33px,75%);border-radius:6px 6px 0 0;background:#80b99b;min-height:4px;position:relative}.bar.alt{background:#d6a65e}.barlabel{font-size:10px;color:var(--muted)}.legend{display:flex;gap:15px;margin-top:13px;color:var(--muted);font-size:11px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:#80b99b}.dot.alt{background:#d6a65e}.donutrow{display:flex;align-items:center;gap:23px;padding:13px 0}.donut{width:142px;height:142px;border-radius:50%;background:conic-gradient(#4c9b74 0 62%,#d6a65e 62% 88%,#d9e5dc 88% 100%);display:grid;place-items:center;flex-shrink:0}.donut:after{content:"";width:91px;height:91px;background:white;border-radius:50%}.donutcenter{position:absolute;text-align:center;font-weight:750;font-size:21px}.donutbox{position:relative}.keylist{flex:1}.keyrow{display:flex;justify-content:space-between;gap:10px;margin:10px 0;font-size:12px}.keyrow span:first-child{color:var(--muted)}.tablecard{padding:0;overflow:hidden}.tablehead{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}.tablehead h3{margin:0}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:left;padding:12px 18px;border-top:1px solid #edf1ee;font-size:12px}th{color:var(--muted);font-weight:600;background:#fbfcfb}td{color:#34453c}.pill{display:inline-flex;padding:4px 8px;border-radius:20px;font-size:10px;font-weight:700;background:#e8f4ed;color:#26704e}.pill.warn{background:#fff4df;color:#9a6817}.pill.gray{background:#eef1ef;color:#637169}.toolbar{display:flex;gap:9px;flex-wrap:wrap}.toolbar input,.toolbar select,.field input,.field select{border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:white;color:var(--ink)}.toolbar input{min-width:190px}.page{display:none}.page.active{display:block}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.field{display:flex;flex-direction:column;gap:6px}.field label{font-size:12px;color:#52645a;font-weight:650}.field input,.field select{width:100%}.field.full{grid-column:1/-1}.formactions{display:flex;gap:9px;justify-content:flex-end;margin-top:20px}.notice{background:#f0f7f2;border:1px solid #d8e9dd;color:#456b55;padding:12px 14px;border-radius:9px;font-size:12px;margin-bottom:17px}.empty{text-align:center;color:var(--muted);padding:30px}.mini{font-size:11px;color:var(--muted)}.pointgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.point{padding:17px}.point h3{margin:0 0 4px}.point .weight{font-size:23px;font-weight:750;margin:13px 0 2px}.progress{height:7px;background:#edf2ee;border-radius:8px;overflow:hidden;margin-top:11px}.progress span{display:block;height:100%;background:#71ad89;border-radius:8px}.modalback{display:none;position:fixed;inset:0;background:#10231c88;align-items:center;justify-content:center;padding:18px;z-index:5}.modalback.show{display:flex}.modal{background:white;border-radius:14px;padding:22px;width:min(540px,100%);box-shadow:0 20px 60px #0003}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modalhead h2{font-size:18px;margin:0}.x{border:0;background:#f1f4f2;border-radius:8px;width:30px;height:30px}.mobilemenu{display:none}
+@media(max-width:1000px){.stats{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.pointgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.sidebar{width:65px;padding:17px 8px}.brand{padding:0 5px 24px}.brandtext,.navlabel,.nav button .navtext,.sidefoot{display:none}.nav button{justify-content:center;padding:12px 5px}.nav .ico{font-size:18px}.topbar{padding:0 16px}.content{padding:22px 15px}.heading{flex-direction:column}.stats{gap:10px}.card{padding:14px}.stat-value{font-size:23px}.pointgrid{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.tablehead{align-items:flex-start;flex-direction:column}.toolbar input{min-width:0;width:100%}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">K</div><div class="brandtext"><b>KALSITO-SWMS</b><small>SMART WASTE SYSTEM</small></div></div>
+  <div class="navlabel">Menu utama</div>
+  <nav class="nav">
+    <button class="active" data-page="dashboard"><span class="ico">▦</span><span class="navtext">Dashboard</span></button>
+    <button data-page="collection"><span class="ico">♻</span><span class="navtext">Data Pengumpulan</span></button>
+    <button data-page="points"><span class="ico">⌖</span><span class="navtext">Titik Pengumpulan</span></button>
+    <button data-page="tracking"><span class="ico">⇄</span><span class="navtext">Keterlacakan</span></button>
+    <button data-page="reports"><span class="ico">▤</span><span class="navtext">Laporan</span></button>
+  </nav>
+  <div class="sidefoot">Prototype konseptual<br>IoT · Cloud · Dashboard<br><br>Kelompok 3 · 2026</div>
+</aside>
+<main class="main">
+  <header class="topbar"><div class="crumb">KALSITO-SWMS / <b id="crumb">Dashboard</b></div><div class="user"><span class="mini">Admin Sistem</span><div class="avatar">A</div></div></header>
+  <div class="content">
+    <section class="page active" id="dashboard">
+      <div class="heading"><div><h1>Dashboard Pengelolaan Limbah</h1><p>Pantau pengumpulan cangkang telur dan tulang ikan dalam satu tampilan.</p></div><button class="btn primary" onclick="openModal()">＋ Catat Pengumpulan</button></div>
+      <div class="grid stats">
+        <div class="card"><div class="stat-top">Total limbah terkumpul <span class="stat-icon">♻</span></div><div class="stat-value" id="totalWeight">248,5 <small style="font-size:13px">kg</small></div><div class="stat-foot">Akumulasi seluruh pencatatan</div></div>
+        <div class="card"><div class="stat-top">Cangkang telur <span class="stat-icon">🥚</span></div><div class="stat-value" id="eggWeight">153,0 <small style="font-size:13px">kg</small></div><div class="stat-foot">Bahan baku organik</div></div>
+        <div class="card"><div class="stat-top">Tulang ikan <span class="stat-icon">🐟</span></div><div class="stat-value" id="fishWeight">95,5 <small style="font-size:13px">kg</small></div><div class="stat-foot">Bahan baku organik</div></div>
+        <div class="card"><div class="stat-top">Titik pengumpulan aktif <span class="stat-icon">⌖</span></div><div class="stat-value">6</div><div class="stat-foot">Lokasi sumber limbah terdaftar</div></div>
+      </div>
+      <div class="grid two">
+        <div class="card"><h3>Tren Pengumpulan</h3><div class="sub">Ilustrasi berat limbah terkumpul per bulan (kg)</div><div class="chart" id="chart"></div><div class="legend"><span><i class="dot"></i>Cangkang telur</span><span><i class="dot alt"></i>Tulang ikan</span></div></div>
+        <div class="card"><h3>Komposisi Limbah</h3><div class="sub">Berdasarkan data ilustratif pada prototype</div><div class="donutrow"><div class="donutbox"><div class="donut"></div><div class="donutcenter">248,5<small style="display:block;font-size:10px;color:#718077;font-weight:500">kg total</small></div></div><div class="keylist"><div class="keyrow"><span><i class="dot"></i>Cangkang telur</span><b id="eggPct">61,6%</b></div><div class="keyrow"><span><i class="dot alt"></i>Tulang ikan</span><b id="fishPct">38,4%</b></div><div class="keyrow"><span><i class="dot" style="background:#d9e5dc"></i>Lainnya</span><b>0%</b></div></div></div></div>
+      </div>
+      <div class="card tablecard"><div class="tablehead"><div><h3>Pengumpulan Terbaru</h3><div class="sub" style="margin:3px 0 0">Lima pencatatan terakhir</div></div><button class="btn" onclick="showPage('collection')">Lihat semua →</button></div><div class="tablewrap"><table><thead><tr><th>ID</th><th>Tanggal</th><th>Titik Pengumpulan</th><th>Jenis Limbah</th><th>Berat</th><th>Status</th></tr></thead><tbody id="recentRows"></tbody></table></div></div>
+    </section>
+    <section class="page" id="collection">
+      <div class="heading"><div><h1>Data Pengumpulan</h1><p>Catat dan kelola berat limbah yang diterima dari setiap titik.</p></div><button class="btn primary" onclick="openModal()">＋ Tambah Data</button></div>
+      <div class="notice">Mode prototype: data yang ditambahkan tersimpan pada browser ini. Integrasi sensor load cell, ESP32, dan Cloud belum diaktifkan.</div>
+      <div class="card tablecard"><div class="tablehead"><h3>Riwayat Pengumpulan</h3><div class="toolbar"><input id="search" placeholder="Cari lokasi atau ID..." oninput="renderTables()"><select id="filterType" onchange="renderTables()"><option value="">Semua jenis limbah</option><option>Cangkang telur</option><option>Tulang ikan</option></select></div></div><div class="tablewrap"><table><thead><tr><th>ID</th><th>Tanggal</th><th>Titik Pengumpulan</th><th>Jenis Limbah</th><th>Berat (kg)</th><th>Status</th></tr></thead><tbody id="allRows"></tbody></table></div></div>
+    </section>
+    <section class="page" id="points">
+      <div class="heading"><div><h1>Titik Pengumpulan</h1><p>Daftar lokasi mitra sumber limbah dan ringkasan kontribusinya.</p></div><button class="btn primary" onclick="addPoint()">＋ Tambah Titik</button></div>
+      <div class="notice">Kapasitas dan berat pada kartu merupakan data simulasi untuk demonstrasi dashboard.</div>
+      <div class="grid pointgrid" id="pointCards"></div>
+    </section>
+    <section class="page" id="tracking">
+      <div class="heading"><div><h1>Keterlacakan Bahan Baku</h1><p>Telusuri perjalanan limbah dari sumber hingga unit pengolahan.</p></div></div>
+      <div class="notice">Alur keterlacakan pada prototype menggunakan ID pencatatan. Pembaruan status dilakukan secara manual oleh operator.</div>
+      <div class="card tablecard"><div class="tablehead"><h3>Daftar Batch Limbah</h3><div class="toolbar"><input id="trackSearch" placeholder="Cari ID batch..." oninput="renderTracking()"></div></div><div class="tablewrap"><table><thead><tr><th>ID Batch</th><th>Sumber</th><th>Jenis Limbah</th><th>Berat</th><th>Waktu Catat</th><th>Status Pengolahan</th><th>Aksi</th></tr></thead><tbody id="trackRows"></tbody></table></div></div>
+    </section>
+    <section class="page" id="reports">
+      <div class="heading"><div><h1>Laporan Pengelolaan</h1><p>Ringkasan data untuk evaluasi program KALSITO.</p></div><button class="btn primary" onclick="downloadCSV()">↓ Ekspor CSV</button></div>
+      <div class="grid stats">
+        <div class="card"><div class="stat-top">Jumlah pencatatan</div><div class="stat-value" id="recordCount">8</div><div class="stat-foot">Seluruh batch tercatat</div></div>
+        <div class="card"><div class="stat-top">Menunggu pengolahan</div><div class="stat-value" id="pendingCount">3</div><div class="stat-foot">Status perlu diperbarui</div></div>
+        <div class="card"><div class="stat-top">Sedang diproses</div><div class="stat-value" id="processCount">3</div><div class="stat-foot">Batch dalam proses</div></div>
+        <div class="card"><div class="stat-top">Selesai diproses</div><div class="stat-value" id="doneCount">2</div><div class="stat-foot">Batch selesai</div></div>
+      </div>
+      <div class="card"><h3>Catatan Evaluasi</h3><p class="mini">Data historis pada dashboard dapat digunakan untuk mengevaluasi jumlah limbah yang berhasil dikumpulkan, komposisi jenis limbah, kontribusi setiap titik, serta status pengolahan. Untuk menghitung persentase limbah yang berhasil dimanfaatkan dibandingkan dengan limbah yang terbuang, sistem perlu dilengkapi pencatatan jumlah limbah yang ditolak atau tidak dapat diolah.</p></div>
+    </section>
+  </div>
+</main>
+</div>
+<div class="modalback" id="modal">
+ <div class="modal"><div class="modalhead"><h2>Catat Pengumpulan Limbah</h2><button class="x" onclick="closeModal()">✕</button></div>
+  <form id="entryForm"><div class="formgrid">
+   <div class="field"><label>Tanggal pengumpulan</label><input id="date" type="date" required></div>
+   <div class="field"><label>Titik pengumpulan</label><select id="location" required><option value="">Pilih lokasi</option><option>UMKM Bakery Citra</option><option>Pasar Ikan Karangantu</option><option>Rumah Tangga RW 03</option><option>Industri Fillet Mina</option><option>UMKM Kuliner Berkah</option><option>Pasar Tradisional Rau</option></select></div>
+   <div class="field"><label>Jenis limbah</label><select id="type" required><option>Cangkang telur</option><option>Tulang ikan</option></select></div>
+   <div class="field"><label>Berat limbah (kg)</label><input id="weight" type="number" min=".01" step=".01" placeholder="Contoh: 12.5" required></div>
+   <div class="field full"><label>Status bahan baku</label><select id="status"><option>Menunggu pengolahan</option><option>Sedang diproses</option><option>Selesai diproses</option></select></div>
+  </div><div class="formactions"><button type="button" class="btn" onclick="closeModal()">Batal</button><button class="btn primary" type="submit">Simpan Data</button></div></form>
+ </div>
+</div>
+<script>
+const seed=[
+{id:'KAL-001',date:'2026-12-13',location:'UMKM Bakery Citra',type:'Cangkang telur',weight:32,status:'Menunggu pengolahan'},
+{id:'KAL-002',date:'2026-12-12',location:'Pasar Ikan Karangantu',type:'Tulang ikan',weight:24.5,status:'Sedang diproses'},
+{id:'KAL-003',date:'2026-12-11',location:'Rumah Tangga RW 03',type:'Cangkang telur',weight:18,status:'Selesai diproses'},
+{id:'KAL-004',date:'2026-12-10',location:'Industri Fillet Mina',type:'Tulang ikan',weight:41,status:'Menunggu pengolahan'},
+{id:'KAL-005',date:'2026-12-09',location:'UMKM Kuliner Berkah',type:'Cangkang telur',weight:27.5,status:'Sedang diproses'},
+{id:'KAL-006',date:'2026-12-08',location:'Pasar Tradisional Rau',type:'Tulang ikan',weight:30,status:'Selesai diproses'},
+{id:'KAL-007',date:'2026-12-07',location:'UMKM Bakery Citra',type:'Cangkang telur',weight:38,status:'Sedang diproses'},
+{id:'KAL-008',date:'2026-12-06',location:'Pasar Ikan Karangantu',type:'Tulang ikan',weight:37,status:'Menunggu pengolahan'}
+];
+let records;try{records=JSON.parse(localStorage.getItem('kalsitoRecords'))||seed}catch(e){records=seed}
+const points=['UMKM Bakery Citra','Pasar Ikan Karangantu','Rumah Tangga RW 03','Industri Fillet Mina','UMKM Kuliner Berkah','Pasar Tradisional Rau'];
+const fmt=n=>Number(n).toLocaleString('id-ID',{minimumFractionDigits:1,maximumFractionDigits:2});
+const statusClass=s=>s==='Selesai diproses'?'pill':s==='Sedang diproses'?'pill warn':'pill gray';
+function save(){localStorage.setItem('kalsitoRecords',JSON.stringify(records));}
+function statusPill(s){return `<span class="${statusClass(s)}">${s}</span>`}
+function rows(list){return list.map(r=>`<tr><td><b>${r.id}</b></td><td>${r.date}</td><td>${r.location}</td><td>${r.type}</td><td>${fmt(r.weight)} kg</td><td>${statusPill(r.status)}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">Belum ada data pengumpulan.</td></tr>'}
+function renderTables(){
+ const q=(document.getElementById('search')?.value||'').toLowerCase(),t=document.getElementById('filterType')?.value||'';
+ const filtered=records.filter(r=>(r.location.toLowerCase().includes(q)||r.id.toLowerCase().includes(q))&&(!t||r.type===t));
+ document.getElementById('allRows').innerHTML=rows(filtered);
+ document.getElementById('recentRows').innerHTML=rows([...records].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5));
+}
+function renderDashboard(){
+ const egg=records.filter(r=>r.type==='Cangkang telur').reduce((s,r)=>s+r.weight,0),fish=records.filter(r=>r.type==='Tulang ikan').reduce((s,r)=>s+r.weight,0),total=egg+fish;
+ document.getElementById('totalWeight').innerHTML=fmt(total)+' <small style="font-size:13px">kg</small>';
+ document.getElementById('eggWeight').innerHTML=fmt(egg)+' <small style="font-size:13px">kg</small>';
+ document.getElementById('fishWeight').innerHTML=fmt(fish)+' <small style="font-size:13px">kg</small>';
+ document.getElementById('eggPct').textContent=total?(egg/total*100).toFixed(1).replace('.',',')+'%':'0%';
+ document.getElementById('fishPct').textContent=total?(fish/total*100).toFixed(1).replace('.',',')+'%':'0%';
+ document.querySelector('.donut').style.background=`conic-gradient(#4c9b74 0 ${total?egg/total*100:0}%,#d6a65e ${total?egg/total*100:0}% 100%)`;
+ const counts={};points.forEach(p=>counts[p]=records.filter(r=>r.location===p).reduce((s,r)=>s+r.weight,0));
+ document.getElementById('pointCards').innerHTML=points.map(p=>`<div class="card point"><div class="stat-top">Titik pengumpulan <span class="stat-icon">⌖</span></div><h3>${p}</h3><div class="weight">${fmt(counts[p]||0)} kg</div><div class="mini">Total limbah tercatat</div><div class="progress"><span style="width:${Math.min(100,(counts[p]||0)/1.2)}%"></span></div></div>`).join('');
+ const n={pending:records.filter(r=>r.status==='Menunggu pengolahan').length,process:records.filter(r=>r.status==='Sedang diproses').length,done:records.filter(r=>r.status==='Selesai diproses').length};
+ document.getElementById('recordCount').textContent=records.length;document.getElementById('pendingCount').textContent=n.pending;document.getElementById('processCount').textContent=n.process;document.getElementById('doneCount').textContent=n.done;
+}
+function renderTracking(){
+ const q=(document.getElementById('trackSearch')?.value||'').toLowerCase();
+ document.getElementById('trackRows').innerHTML=records.filter(r=>r.id.toLowerCase().includes(q)||r.location.toLowerCase().includes(q)).map(r=>`<tr><td><b>${r.id}</b></td><td>${r.location}</td><td>${r.type}</td><td>${fmt(r.weight)} kg</td><td>${r.date}</td><td>${statusPill(r.status)}</td><td><select aria-label="Ubah status ${r.id}" onchange="changeStatus('${r.id}',this.value)" style="border:1px solid #e3eae5;border-radius:7px;padding:6px"><option ${r.status==='Menunggu pengolahan'?'selected':''}>Menunggu pengolahan</option><option ${r.status==='Sedang diproses'?'selected':''}>Sedang diproses</option><option ${r.status==='Selesai diproses'?'selected':''}>Selesai diproses</option></select></td></tr>`).join('')||'<tr><td colspan="7" class="empty">Data tidak ditemukan.</td></tr>';
+}
+function changeStatus(id,s){records=records.map(r=>r.id===id?{...r,status:s}:r);save();renderAll()}
+function renderChart(){let vals=[{e:25,f:18,m:'Jul'},{e:31,f:20,m:'Agu'},{e:28,f:25,m:'Sep'},{e:37,f:21,m:'Okt'},{e:34,f:28,m:'Nov'},{e:42,f:31,m:'Des'}];document.getElementById('chart').innerHTML=vals.map(v=>`<div class="barwrap"><div style="display:flex;align-items:end;gap:3px;height:155px"><div class="bar" style="height:${v.e/45*145}px"></div><div class="bar alt" style="height:${v.f/45*145}px"></div></div><span class="barlabel">${v.m}</span></div>`).join('')}
+function renderAll(){renderDashboard();renderTables();renderTracking()}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('crumb').textContent=({dashboard:'Dashboard',collection:'Data Pengumpulan',points:'Titik Pengumpulan',tracking:'Keterlacakan',reports:'Laporan'})[id];renderAll()}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function openModal(){document.getElementById('date').value=new Date().toISOString().slice(0,10);document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+document.getElementById('entryForm').addEventListener('submit',e=>{e.preventDefault();const next=records.length?Math.max(...records.map(r=>Number(r.id.split('-')[1])||0))+1:1;records.unshift({id:'KAL-'+String(next).padStart(3,'0'),date:document.getElementById('date').value,location:document.getElementById('location').value,type:document.getElementById('type').value,weight:Number(document.getElementById('weight').value),status:document.getElementById('status').value});save();renderAll();closeModal();e.target.reset();showPage('collection')});
+function addPoint(){alert('Pada prototype ini, enam titik pengumpulan contoh sudah disediakan. Penambahan titik baru memerlukan pengembangan modul data lokasi.')}
+function downloadCSV(){const header=['ID','Tanggal','Lokasi','Jenis Limbah','Berat (kg)','Status'];const lines=records.map(r=>[r.id,r.date,r.location,r.type,r.weight,r.status].map(v=>'"'+String(v).replaceAll('"','""')+'"').join(','));const blob=new Blob(['\ufeff'+[header.join(','),...lines].join('\n')],{type:'text/csv;charset=utf-8;'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='laporan-kalsito-swms.csv';a.click();URL.revokeObjectURL(a.href)}
+renderChart();renderAll();
+</script>
+</body>
+</html>
